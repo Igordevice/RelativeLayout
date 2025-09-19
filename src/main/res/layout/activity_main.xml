@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="#B8BF99">
+
+
+    <View
+        android:id="@+id/view_center"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_centerHorizontal="true"/>
+
+    <TextView
+        android:id="@+id/paragrafo1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="150dp"
+        android:text="Tela de Cadastro!"
+        android:textColor="#ffffff"
+        android:textSize="20dp"
+        />
+
+    <TextView
+        android:id="@+id/paragrafo2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/paragrafo1"
+        android:text="Digite seu E-mail: "
+        android:layout_marginTop="60dp"
+        android:layout_marginStart="16dp"/>
+
+    <EditText
+        android:id="@+id/text_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/paragrafo1"
+        android:background="#ffffff"
+        android:hint=" E-mail"
+        android:padding="2dp"
+        android:layout_marginTop="90dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        />
+    <TextView
+        android:id="@+id/paragrafo3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/paragrafo2"
+        android:text="Digite sua senha: "
+        android:layout_marginTop="50dp"
+        android:layout_marginStart="16dp"/>
+
+    <EditText
+        android:id="@+id/text_senha"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/text_email"
+        android:background="#ffffff"
+        android:hint="Digite sua senha"
+        android:padding="2dp"
+        android:layout_marginTop="38dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        />
+
+      <Button
+          android:id="@+id/btnLogar"
+          android:layout_toStartOf="@+id/view_center"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_below="@+id/text_senha"
+          android:layout_marginTop="40dp"
+          android:layout_marginStart="16dp"
+          android:layout_marginEnd="16dp"
+          android:hint="Logar"
+          android:backgroundTint="@color/black"
+          android:textColorHint="ffffff"
+          />
+
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_toEndOf="@+id/view_center"
+        android:layout_toStartOf="@+id/view_center"
+        android:layout_below="@+id/text_senha"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="16dp"
+        android:layout_alignParentEnd="true"
+        android:hint="cadastrar"
+        android:backgroundTint="@color/black"
+        android:textColorHint="ffffff"
+        />
+
+
+
+
+
+</RelativeLayout>
